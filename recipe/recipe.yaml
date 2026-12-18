@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "342"
+  version: "343"
   # presently does not solve for 3.15 due to... vim?
   python_check_max: "3.14"
 
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/diffoscope/diffoscope-${{ version }}.tar.gz
-  sha256: 46eff3ae757d6eaae79c88d64db67796cdbb094dca0b516dc93972f0a0d924c1
+  sha256: 0def06f8082d945c3247dff9bffda592e1c754dbda4ed4e40090aa6be6afcddd
 
 build:
   number: 0
